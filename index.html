@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClearFlow Water Line Repair | 24/7 Emergency Service</title>
+    <style>
+        /* --- CSS STYLES --- */
+        :root {
+            --primary-color: #005f9e; /* Deep Water Blue */
+            --secondary-color: #008cba; /* Lighter Blue */
+            --accent-color: #f39c12; /* Emergency Orange */
+            --text-dark: #333;
+            --text-light: #f4f4f4;
+            --background-light: #fff;
+            --background-gray: #f9f9f9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--text-dark);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Header & Nav */
+        header {
+            background: var(--primary-color);
+            color: var(--text-light);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a:hover {
+            color: var(--accent-color);
+        }
+
+        .cta-btn-nav {
+            background: var(--accent-color);
+            padding: 8px 15px;
+            border-radius: 5px;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 95, 158, 0.8), rgba(0, 95, 158, 0.8)), url('https://images.unsplash.com/photo-1585704032915-c3400ca199e7?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        .btn-main {
+            display: inline-block;
+            background: var(--accent-color);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            transition: background 0.3s;
+        }
+
+        .btn-main:hover {
+            background: #e67e22;
+        }
+
+        /* Services Section */
+        .section {
+            padding: 60px 0;
+        }
+
+        .bg-light {
+            background: var(--background-gray);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            color: var(--primary-color);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1100px;
+            margin: auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: var(--secondary-color);
+        }
+
+        /* Emergency Banner */
+        .emergency-banner {
+            background: var(--text-dark);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .emergency-banner h2 {
+            color: var(--accent-color);
+            margin-bottom: 10px;
+        }
+
+        /* Contact Section */
+        .contact-container {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            background: var(--primary-color);
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .btn-submit:hover {
+            background: var(--secondary-color);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .container { flex-direction: column; }
+            nav ul { margin-top: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">ClearFlow Repair</div>
+            <nav>
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact" class="cta-btn-nav">Call Now: 555-0199</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div>
+            <h1>Expert Water Line Repair & Replacement</h1>
+            <p>Leaking pipes? Low pressure? We provide 24/7 trenchless repair and diagnostics.</p>
+            <a href="#contact" class="btn-main">Get a Free Estimate</a>
+        </div>
+    </section>
+
+    <section id="services" class="section bg-light">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-grid">
+            <div class="card">
+                <h3>Leak Detection</h3>
+                <p>Advanced acoustic and thermal imaging to find leaks underground without digging up your yard first.</p>
+            </div>
+            <div class="card">
+                <h3>Main Line Repair</h3>
+                <p>Full repair services for main water lines damaged by tree roots, age, or shifting soil.</p>
+            </div>
+            <div class="card">
+                <h3>Trenchless Technology</h3>
+                <p>We use pull-through technology to replace pipes with minimal disruption to your landscaping.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="emergency-banner">
+        <h2>24/7 Emergency Response</h2>
+        <p>Water line breaks don't wait for business hours. Neither do we.</p>
+        <br>
+        <h3>Call Us Immediately: (555) 123-4567</h3>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container" style="display:block; text-align:center; max-width: 800px;">
+            <h2 class="section-title">Why Choose ClearFlow?</h2>
+            <p>With over 15 years of experience, we specialize in the "invisible" plumbing problems. We are licensed, bonded, and insured. We prioritize leaving your property as clean as we found it.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-light">
+        <h2 class="section-title">Request Service</h2>
+        <div class="contact-container">
+            <form>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="Your Name">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" placeholder="(555) 555-5555">
+                </div>
+                <div class="form-group">
+                    <label for="issue">Describe the Issue</label>
+                    <textarea id="issue" rows="4" placeholder="I have a wet spot in my yard..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Request Call Back</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 ClearFlow Water Line Repair. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
